@@ -1,0 +1,220 @@
+@media (max-width: 767px) {
+
+    .center {
+        padding-left: calc(50% - 172px);
+        padding-right: calc(50% - 172px);
+        overflow-x: hidden;
+    }
+
+    .header {
+        position: relative;
+        height: 648px;
+        padding-top: 147px;
+    }
+
+    .header__biggreenstar-mob {
+        position: absolute;
+        display: block;
+        top: 0;
+        right: 0;
+    }
+
+    .header__title {
+        position: relative;
+        font-size: 40px;
+        text-align: center;
+
+    }
+
+    .header__upstars-mob {
+        position: absolute;
+        display: flex;
+        gap: 19px;
+        scale: 0.5;
+        top: 64px;
+        left: 37px;
+    }
+
+    // ПОЛОСА АНИМАЦИИ
+    .animated {
+        display: flex;
+        height: 52px;
+        overflow-x: hidden;
+        white-space: nowrap;
+    }
+
+    .animated__strip-text {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        text-wrap-mode: nowrap;
+        animation: moveLeft 21s linear infinite;
+
+        .animated__strip-centertext {
+            display: flex;
+            height: 20px;
+            gap: 28px;
+            font-weight: 700;
+            font-size: 16px;
+            color: black;
+            text-wrap-mode: nowrap;
+        }
+    }
+
+    .header__button {
+        position: relative;
+        width: 285px;
+        font-size: 16px;
+
+        &-link {
+            display: flex;
+            justify-content: center;
+            text-decoration: none;
+        }
+    }
+
+    .header__downstars {
+        right: 34px;
+        bottom: 28px;
+        display: flex;
+
+        &-imgmobile {
+            height: 64px;
+            position: absolute;
+            right: 34px;
+            bottom: 28px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+    }
+
+
+    .header__rightstar {
+        display: none;
+    }
+
+    .header__rightstar-mob {
+        position: absolute;
+        top: 0px;
+        right: 0px;
+    }
+
+    .header__title-disc {
+        font-size: 16px;
+        line-height: 100%;
+        text-align: center;
+    }
+
+    .header__br {
+        display: none;
+    }
+
+    .main {
+        display: none;
+    }
+
+    .header__downstars-desktop {
+        display: none;
+    }
+
+    .header__upstars {
+        display: none;
+    }
+
+    .minigames__card-img {
+        display: none;
+    }
+
+    // МИНИ ИГРЫ
+    .minigames__content {
+        padding-bottom: 10px;
+    }
+
+    .minigames__content-title {
+        padding-bottom: 48px;
+        padding-top: 48px;
+        font-size: 40px;
+    }
+
+    .minigames__card-title {
+        display: inline-block;
+        font-size: 32px;
+
+    }
+
+    .minigames__card {
+        display: flex;
+        flex-direction: column-reverse;
+        flex-wrap: nowrap;
+        align-items: center;
+        height: auto;
+        width: auto;
+
+        &-conteiner {
+            display: flex;
+            flex-direction: column;
+            max-height: 71vh;
+            width: auto;
+            padding-bottom: 32px;
+        }
+
+        &-imgmob {
+            display: block;
+        }
+
+        &-disc {
+            font-size: 4vw;
+            display: inline-block;
+
+        }
+
+        &-button {
+            width: 285px;
+            height: 55px;
+            font-size: 16px;
+        }
+
+        &--box {
+            display: flex;
+            padding-top: 30px;
+            gap: 16px;
+        }
+    }
+
+    .reverse__one {
+        width: auto;
+        height: auto;
+
+        &__two {
+            width: auto;
+            height: auto;
+
+        }
+    }
+
+    .minigames__link-fist {
+        transform: rotateZ(10deg);
+        position: absolute;
+        z-index: 3;
+        font-size: 117px;
+        padding-left: 97px;
+        padding-top: 48px;
+    }
+
+    .minigames__downstars {
+        display: none;
+    }
+
+}
+
+@keyframes moveLeft {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+@import 'tablet';
